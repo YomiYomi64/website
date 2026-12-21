@@ -4,32 +4,42 @@
 
   <url>
        <loc>https://blackdisc.online/</loc>
-       <lastmod>2026-11-02T00:28:35+00:00</lastmod>
+       <lastmod>2026-12-21T18:33:21+00:00</lastmod>
        <priority>1.0000</priority>
   </url>
   <url>
        <loc>https://blackdisc.online/calendar</loc>
-       <lastmod>2026-11-02T00:28:35+00:00</lastmod>
+       <lastmod>2026-12-21T18:33:21+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://blackdisc.online/about</loc>
-       <lastmod>2026-11-02T00:28:35+00:00</lastmod>
+       <lastmod>2026-12-21T18:33:21+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://blackdisc.online/music</loc>
-       <lastmod>2026-11-02T00:28:35+00:00</lastmod>
+       <lastmod>2026-12-21T18:33:21+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://blackdisc.online/film</loc>
-       <lastmod>2026-11-02T00:28:35+00:00</lastmod>
+       <lastmod>2026-12-21T18:33:21+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
-       <loc>https://blackdisc.online/library</loc>
-       <lastmod>2026-11-02T00:28:35+00:00</lastmod>
+       <loc>https://blackdisc.online/blog</loc>
+       <lastmod>2026-12-21T18:33:21+00:00</lastmod>
        <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://blackdisc.online/procyon</loc>
+       <lastmod>2026-12-21T18:33:21+00:00</lastmod>
+       <priority>0.5120</priority>
+  </url>
+  <url>
+       <loc>https://blackdisc.online/save001</loc>
+       <lastmod>2026-12-21T18:33:21+00:00</lastmod>
+       <priority>0.4096</priority>
   </url>
 </urlset>
